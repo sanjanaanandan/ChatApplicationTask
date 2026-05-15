@@ -41,4 +41,5 @@ The project was developed and tested using Eclipse IDE and Java. It helps in und
 Overall, this project provides practical knowledge of Java networking and multithreading by building a functional real-time chat application capable of handling multiple users simultaneously.
 
 Output Screenshot:
+
 <img width="564" height="353" alt="Image" src="https://github.com/user-attachments/assets/9e8adc76-95ac-44c7-8b97-5ca5cdb71a08" />
